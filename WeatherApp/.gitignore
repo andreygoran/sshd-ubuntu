@@ -1,0 +1,13 @@
+# .NET build output
+server/bin/
+server/obj/
+
+# Generated React build (run `npm run build` in client/ to regenerate)
+server/wwwroot/
+
+# Node
+client/node_modules/
+client/dist/
+
+# Misc
+*.log
